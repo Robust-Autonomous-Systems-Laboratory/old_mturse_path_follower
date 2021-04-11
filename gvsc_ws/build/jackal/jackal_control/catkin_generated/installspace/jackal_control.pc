@@ -1,0 +1,8 @@
+prefix=/home/user/path_follower/gvsc_ws/install
+
+Name: jackal_control
+Description: Description of jackal_control
+Version: 0.7.5
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
