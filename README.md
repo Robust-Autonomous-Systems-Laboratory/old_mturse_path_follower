@@ -20,8 +20,9 @@ This README would normally document whatever steps are necessary to get your app
 8. git clone https://github.com/jackal/jackal.git
 9. git clone https://LeaderFollower@bitbucket.org/DataspeedInc/velodyne_simulator.git
 10. git clone https://github.com/ros-drivers/pointgrey_camera_driver.git
-11. cd ..
-12. catkin_make
+11. git clone https://github.com/jackal/jackal_desktop.git
+12. cd ..
+13. catkin_make
 
 ## How do I Launch the path_follower? ###
 
