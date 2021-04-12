@@ -1,8 +1,0 @@
-prefix=/home/user/path_follower/gvsc_ws/devel
-
-Name: jackal_description
-Description: Description of jackal_description
-Version: 0.7.5
-Cflags: 
-Libs: -L${prefix}/lib 
-Requires: 
