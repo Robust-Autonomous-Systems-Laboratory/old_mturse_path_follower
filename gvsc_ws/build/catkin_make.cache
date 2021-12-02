@@ -1,0 +1,2 @@
+follower:jackal/jackal_control:jackal/jackal_description:jackal/jackal_msgs:jackal/jackal_navigation:jackal/jackal_tutorials:jackal_desktop/jackal_desktop:jackal_desktop/jackal_viz
+-DCATKIN_DEVEL_PREFIX=/home/administrator/path_follower/gvsc_ws/devel -DCMAKE_INSTALL_PREFIX=/home/administrator/path_follower/gvsc_ws/install -G Unix Makefiles
