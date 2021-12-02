@@ -9,58 +9,43 @@ This README would normally document whatever steps are necessary to get your app
 * [Learn Markdown](https://bitbucket.org/tutorials/markdowndemo)
 
 ### How do I get set up? ###
-
-1. Go to the Home directory
-2. git clone https://LeaderFollower@bitbucket.org/MTURSE/path_follower.git
-3. cd path_follower
-4. cd gvsc_ws
-5. cd src
-6. git clone https://github.com/clearpathrobotics/LMS1xx.git
-7. git clone https://github.com/jackal/jackal_simulator.git
-8. git clone https://github.com/jackal/jackal.git
-9. git clone https://LeaderFollower@bitbucket.org/DataspeedInc/velodyne_simulator.git
-10. git clone https://github.com/ros-drivers/pointgrey_camera_driver.git
-11. git clone https://github.com/jackal/jackal_desktop.git
-12. cd ..
-13. catkin_make
-
-## How do I Launch the path_follower? ###
-
-1. Open a terminal
-2. cd path_follower
-3. cd gvsc_ws
-4. source devel/setup.bash
-5. roslaunch jackal_gazebo jackal_world.launch config:=front_laser
-6. Open 3 new terminals for a total of four
-7. Repeat steps 2,3 and 4 for each of the new terminals
-8. Use the newly created terminals to launch the following commands:
-9. roslaunch jackal_navigation amcl_demo.launch
-10. roslaunch jackal_viz view_robot.launch config:=localization
-//need help on creating a proper ros bag? check the next section.
-11. rosrun follower path_follower.py
-12. Open a new terminal. At this point you should have a total of 5
-13. cd path_follower
-14. cd gvsc_ws
-15. rosbag play 2021.~.bag
-
-## How do I create a proper rosbag? ###
-1. perform "How do I launch the path_follower?" up to 8.2
-// Similar to the steps of 9 -12 of that guide
-2. Open a new terminal
-3. cd path_follower
-4. cd gvsc_ws
-5. rosbag record -a //records all topics, we technically only care about a few of these.
-6. open rvis visual tool
-7. place a 2d Nav goal // or do whatever you need to record.
-8. when done, go ctrl-x ctrl-c the rosbag record.
-9. kill the simulation the same way
-10. in one of terminals that aren't doing anything, do "rosrun follower rosbag_to_waypoints.py"
-11. rosbag record goal_pose 
-12. rosbag play 2021.~ //the ros bag you just recorded
-//what this does is convert the data you just got into something our path_follower can handle.
-13. stop the rosbag recording when the rosbag that is playing is finished.
-14. make a note of which ros bag is the one you just created as the proper ros bag to use.
-15. you are done and all other processes can be killed.
+This is a full guide for how to connect and start up jackal 1, as of 11/16/2021. It will include how to ssh in to the robot, navigate to the correct files to create a map,
+how to save the map, and how to configure the leader follower system to look at the same map. Conversion and path following is the same as we did in simulation.
+1 confirm velodyne is not plugged into jackal (ethernet)
+2 confirm whether or not the router usb is plugged in. if it is, you need to connect your laptop to mtuautonomy after the jackal starts.
+Else
+confirm your laptop is connected to mtuopen.
+3 turn on jackal.
+you can confirm that the jackal is working, when you can connect the ps4 controller (by hiting the ps button on the controller) the jackal takes ~20 seconds before you can connect to it
+with this controller.
+Lb and Rb are speed modifiers, one needs to be pressed in order for you to move it with the left analog stick.
+4 ssh -X administrator@141.219.120.40 (mtu open) or ssh -X administrator@192.168.0.100
+NOTE:-X is so we can get visuals from things like rviz.
+5 pass: jackal1@admin
+NOTE: now you should be ssh'd into the jackal. some key folders are ~/path_follower/gvsc_ws/src/jackal/jackal_navigation/launch as this is where all our launch files are located. 
+~/path_follower/gvsc_ws/src/follower/scripts are where the scripts are located.
+6 plug in the velodyne lidar (ethernet)
+7 type lidarconfig
+8 cd ~/path_follower/gvsc_ws/src/jackal/jackal_navigation/launch
+9 roslaunch mapper.launch 
+10 drive the jackal around. 
+NOTE: where ever the jackal started up is 0 0 on the map. so if you drive the robot away from the lab, it will be off in space at wherever we are located relative to the jackals turn on point.
+you should also be able to observe the map being generated. 
+11 when satisfied with the map, save it. in a seperate terminal (you will need to ssh again) rosrun map_server map_save -f mapname
+NOTE we are calling our map mapname in this example.
+12 ctrl x+c the terminal running mapper.launch
+13 gedit path_follower.launch
+14 ctrl f .yaml, this line should be replace to point to the mapname.yaml file.
+15 save
+16 roslaunch path_follower.launch 
+17 now you are able to record a bag file from the leaders perspective, rosbag record -o bagname.bag /amcl_pose 
+18 navigate the jackal and stop recording when path is complete
+19 we need to convert the bag to waypoints. open a third terminal and navigate to ~/path_follower/gvsc_ws/src/follower/scripts. python rosbag_to_waypoints.py in one terminal rosbag record -o bagnameconverted.bag -a
+in another terminal rosbag play bagname.bag
+20 wait till the bag is done being converted, and stop recording when the bagname.bag is finished.
+21 kill the script and python path_follower.py
+22 rosbag play bagnameconverted.bag 
+23 the jackal shall now be following the path it believes that the leader has taken.
 
 ### Contribution guidelines ###
 
