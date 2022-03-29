@@ -30,7 +30,7 @@ This README would normally document whatever steps are necessary to get your app
 2. cd path_follower
 3. cd gvsc_ws
 4. source devel/setup.bash
-5. roslaunch jackal_gazebo jackal_world.launch config:=front_laser
+5. roslaunch jackal_gazebo jackal_world.launch config:=front_laser # may need to sudo apt-get install ros-melodic-sick-tim
 6. Open 3 new terminals for a total of four
 7. Repeat steps 2,3 and 4 for each of the new terminals
 8. Use the newly created terminals to launch the following commands:
