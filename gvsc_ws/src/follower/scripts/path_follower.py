@@ -5,15 +5,17 @@ from std_msgs.msg import String
 import geometry_msgs.msg
 from geometry_msgs.msg import Pose, PoseStamped
 from geometry_msgs.msg import PoseWithCovarianceStamped, TransformStamped
+from actionlib_msgs.msg import GoalStatusArray
 from move_base_msgs.msg import MoveBaseActionGoal
 global goal_pose
-goal_pose = PoseStamped()
-global move_goal 
+global move_goal
 move_goal = MoveBaseActionGoal()
+#goal_pose = PoseStamped()
+goal_pose = MoveBaseActionGoal()
 def callback(msg):
     global goal_pose
     global path_pub
-
+    global move_goal
     global counter 
     
     if counter >= 5:
@@ -50,8 +52,8 @@ def talker():
 
     # Publishes path to /move_base_simple/goal topic
     global path_pub
+    #path_pub = rospy.Publisher('/move_base_simple/goal', PoseStamped, queue_size=10)
     path_pub = rospy.Publisher('/move_base/goal', MoveBaseActionGoal, queue_size=10)
-
    
 
 if __name__ == '__main__':

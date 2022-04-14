@@ -326,20 +326,8 @@ catkin_DIR:PATH=/opt/ros/melodic/share/catkin/cmake
 //The directory containing a CMake configuration file for class_loader.
 class_loader_DIR:PATH=/opt/ros/melodic/share/class_loader/cmake
 
-//The directory containing a CMake configuration file for cmake_modules.
-cmake_modules_DIR:PATH=/opt/ros/melodic/share/cmake_modules/cmake
-
 //The directory containing a CMake configuration file for console_bridge.
 console_bridge_DIR:PATH=/usr/lib/x86_64-linux-gnu/console_bridge/cmake
-
-//The directory containing a CMake configuration file for controller_interface.
-controller_interface_DIR:PATH=/opt/ros/melodic/share/controller_interface/cmake
-
-//The directory containing a CMake configuration file for controller_manager.
-controller_manager_DIR:PATH=/opt/ros/melodic/share/controller_manager/cmake
-
-//The directory containing a CMake configuration file for controller_manager_msgs.
-controller_manager_msgs_DIR:PATH=/opt/ros/melodic/share/controller_manager_msgs/cmake
 
 //The directory containing a CMake configuration file for cpp_common.
 cpp_common_DIR:PATH=/opt/ros/melodic/share/cpp_common/cmake
@@ -350,20 +338,8 @@ diagnostic_msgs_DIR:PATH=/opt/ros/melodic/share/diagnostic_msgs/cmake
 //The directory containing a CMake configuration file for diagnostic_updater.
 diagnostic_updater_DIR:PATH=/opt/ros/melodic/share/diagnostic_updater/cmake
 
-//The directory containing a CMake configuration file for diff_drive_controller.
-diff_drive_controller_DIR:PATH=/opt/ros/melodic/share/diff_drive_controller/cmake
-
 //The directory containing a CMake configuration file for dynamic_reconfigure.
 dynamic_reconfigure_DIR:PATH=/opt/ros/melodic/share/dynamic_reconfigure/cmake
-
-//The directory containing a CMake configuration file for eigen_conversions.
-eigen_conversions_DIR:PATH=/opt/ros/melodic/share/eigen_conversions/cmake
-
-//Value Computed by CMake
-follow_waypoints_BINARY_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/build/follow_waypoints
-
-//Value Computed by CMake
-follow_waypoints_SOURCE_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/src/follow_waypoints
 
 //Value Computed by CMake
 follower_BINARY_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/build/follower
@@ -373,9 +349,6 @@ follower_SOURCE_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/src/followe
 
 //The directory containing a CMake configuration file for gazebo_ros.
 gazebo_ros_DIR:PATH=gazebo_ros_DIR-NOTFOUND
-
-//The directory containing a CMake configuration file for gazebo_ros_control.
-gazebo_ros_control_DIR:PATH=gazebo_ros_control_DIR-NOTFOUND
 
 //The directory containing a CMake configuration file for gencpp.
 gencpp_DIR:PATH=/opt/ros/melodic/share/gencpp/cmake
@@ -394,9 +367,6 @@ gennodejs_DIR:PATH=/opt/ros/melodic/share/gennodejs/cmake
 
 //The directory containing a CMake configuration file for genpy.
 genpy_DIR:PATH=/opt/ros/melodic/share/genpy/cmake
-
-//The directory containing a CMake configuration file for geographic_msgs.
-geographic_msgs_DIR:PATH=/opt/ros/melodic/share/geographic_msgs/cmake
 
 //The directory containing a CMake configuration file for geometry_msgs.
 geometry_msgs_DIR:PATH=/opt/ros/melodic/share/geometry_msgs/cmake
@@ -450,9 +420,6 @@ gtest_hide_internal_symbols:BOOL=OFF
 //Dependencies for the target
 gtest_main_LIB_DEPENDS:STATIC=general;-lpthread;general;gtest;
 
-//The directory containing a CMake configuration file for hardware_interface.
-hardware_interface_DIR:PATH=/opt/ros/melodic/share/hardware_interface/cmake
-
 //Value Computed by CMake
 image_exposure_msgs_BINARY_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/build/pointgrey_camera_driver/image_exposure_msgs
 
@@ -464,9 +431,6 @@ image_exposure_msgs_SOURCE_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/
 
 //The directory containing a CMake configuration file for image_transport.
 image_transport_DIR:PATH=/opt/ros/melodic/share/image_transport/cmake
-
-//The directory containing a CMake configuration file for interactive_marker_twist_server.
-interactive_marker_twist_server_DIR:PATH=/opt/ros/melodic/share/interactive_marker_twist_server/cmake
 
 //Value Computed by CMake
 jackal_control_BINARY_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/build/jackal/jackal_control
@@ -522,20 +486,11 @@ jackal_viz_BINARY_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/build/jac
 //Value Computed by CMake
 jackal_viz_SOURCE_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/src/jackal_desktop/jackal_viz
 
-//The directory containing a CMake configuration file for joint_state_controller.
-joint_state_controller_DIR:PATH=/opt/ros/melodic/share/joint_state_controller/cmake
-
-//The directory containing a CMake configuration file for kdl_parser.
-kdl_parser_DIR:PATH=/opt/ros/melodic/share/kdl_parser/cmake
-
 //Path to a library.
-lib:FILEPATH=/opt/ros/melodic/lib/libtf2.so
+lib:FILEPATH=/opt/ros/melodic/lib/libxmlrpcpp.so
 
 //Value Computed by CMake
 lms1xx_BINARY_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/build/LMS1xx
-
-//The directory containing a CMake configuration file for lms1xx.
-lms1xx_DIR:PATH=/home/administrator/path_follower/gvsc_ws/devel/share/lms1xx/cmake
 
 //Value Computed by CMake
 lms1xx_SOURCE_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/src/LMS1xx
@@ -549,44 +504,8 @@ message_generation_DIR:PATH=/opt/ros/melodic/share/message_generation/cmake
 //The directory containing a CMake configuration file for message_runtime.
 message_runtime_DIR:PATH=/opt/ros/melodic/share/message_runtime/cmake
 
-//The directory containing a CMake configuration file for move_base.
-move_base_DIR:PATH=/opt/ros/melodic/share/move_base/cmake
-
 //The directory containing a CMake configuration file for move_base_msgs.
 move_base_msgs_DIR:PATH=/opt/ros/melodic/share/move_base_msgs/cmake
-
-//Value Computed by CMake
-multi_jackal_base_BINARY_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/build/multi_jackal/multi_jackal_base
-
-//Value Computed by CMake
-multi_jackal_base_SOURCE_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/src/multi_jackal/multi_jackal_base
-
-//Value Computed by CMake
-multi_jackal_control_BINARY_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/build/multi_jackal/multi_jackal_control
-
-//Value Computed by CMake
-multi_jackal_control_SOURCE_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/src/multi_jackal/multi_jackal_control
-
-//Value Computed by CMake
-multi_jackal_description_BINARY_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/build/multi_jackal/multi_jackal_description
-
-//Value Computed by CMake
-multi_jackal_description_SOURCE_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/src/multi_jackal/multi_jackal_description
-
-//Value Computed by CMake
-multi_jackal_nav_BINARY_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/build/multi_jackal/multi_jackal_nav
-
-//Value Computed by CMake
-multi_jackal_nav_SOURCE_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/src/multi_jackal/multi_jackal_nav
-
-//Value Computed by CMake
-multi_jackal_tutorials_BINARY_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/build/multi_jackal/multi_jackal_tutorials
-
-//Value Computed by CMake
-multi_jackal_tutorials_SOURCE_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/src/multi_jackal/multi_jackal_tutorials
-
-//The directory containing a CMake configuration file for nav_msgs.
-nav_msgs_DIR:PATH=/opt/ros/melodic/share/nav_msgs/cmake
 
 //The directory containing a CMake configuration file for nodelet.
 nodelet_DIR:PATH=/opt/ros/melodic/share/nodelet/cmake
@@ -603,26 +522,11 @@ pointgrey_camera_description_SOURCE_DIR:STATIC=/home/administrator/path_follower
 //Value Computed by CMake
 pointgrey_camera_driver_BINARY_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/build/pointgrey_camera_driver/pointgrey_camera_driver
 
-//The directory containing a CMake configuration file for pointgrey_camera_driver.
-pointgrey_camera_driver_DIR:PATH=/home/administrator/path_follower/gvsc_ws/devel/share/pointgrey_camera_driver/cmake
-
 //Value Computed by CMake
 pointgrey_camera_driver_SOURCE_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/src/pointgrey_camera_driver/pointgrey_camera_driver
 
-//The directory containing a CMake configuration file for realtime_tools.
-realtime_tools_DIR:PATH=/opt/ros/melodic/share/realtime_tools/cmake
-
-//The directory containing a CMake configuration file for robot_localization.
-robot_localization_DIR:PATH=/opt/ros/melodic/share/robot_localization/cmake
-
-//The directory containing a CMake configuration file for robot_state_publisher.
-robot_state_publisher_DIR:PATH=/opt/ros/melodic/share/robot_state_publisher/cmake
-
 //The directory containing a CMake configuration file for rosconsole.
 rosconsole_DIR:PATH=/opt/ros/melodic/share/rosconsole/cmake
-
-//The directory containing a CMake configuration file for rosconsole_bridge.
-rosconsole_bridge_DIR:PATH=/opt/ros/melodic/share/rosconsole_bridge/cmake
 
 //The directory containing a CMake configuration file for roscpp.
 roscpp_DIR:PATH=/opt/ros/melodic/share/roscpp/cmake
@@ -660,9 +564,6 @@ rostime_DIR:PATH=/opt/ros/melodic/share/rostime/cmake
 //The directory containing a CMake configuration file for sensor_msgs.
 sensor_msgs_DIR:PATH=/opt/ros/melodic/share/sensor_msgs/cmake
 
-//The directory containing a CMake configuration file for smach.
-smach_DIR:PATH=/opt/ros/melodic/share/smach/cmake
-
 //The directory containing a CMake configuration file for smclib.
 smclib_DIR:PATH=/opt/ros/melodic/share/smclib/cmake
 
@@ -678,17 +579,8 @@ statistics_msgs_SOURCE_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/src/
 //The directory containing a CMake configuration file for std_msgs.
 std_msgs_DIR:PATH=/opt/ros/melodic/share/std_msgs/cmake
 
-//The directory containing a CMake configuration file for std_srvs.
-std_srvs_DIR:PATH=/opt/ros/melodic/share/std_srvs/cmake
-
 //The directory containing a CMake configuration file for tf2.
 tf2_DIR:PATH=/opt/ros/melodic/share/tf2/cmake
-
-//The directory containing a CMake configuration file for tf2_geometry_msgs.
-tf2_geometry_msgs_DIR:PATH=/opt/ros/melodic/share/tf2_geometry_msgs/cmake
-
-//The directory containing a CMake configuration file for tf2_kdl.
-tf2_kdl_DIR:PATH=/opt/ros/melodic/share/tf2_kdl/cmake
 
 //The directory containing a CMake configuration file for tf2_msgs.
 tf2_msgs_DIR:PATH=/opt/ros/melodic/share/tf2_msgs/cmake
@@ -701,12 +593,6 @@ tf2_ros_DIR:PATH=/opt/ros/melodic/share/tf2_ros/cmake
 
 //The directory containing a CMake configuration file for tf.
 tf_DIR:PATH=/opt/ros/melodic/share/tf/cmake
-
-//The directory containing a CMake configuration file for urdf.
-urdf_DIR:PATH=/opt/ros/melodic/share/urdf/cmake
-
-//The directory containing a CMake configuration file for uuid_msgs.
-uuid_msgs_DIR:PATH=/opt/ros/melodic/share/uuid_msgs/cmake
 
 //Value Computed by CMake
 velodyne_description_BINARY_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/build/velodyne_simulator/velodyne_description
@@ -734,9 +620,6 @@ wfov_camera_msgs_DIR:PATH=/home/administrator/path_follower/gvsc_ws/devel/share/
 
 //Value Computed by CMake
 wfov_camera_msgs_SOURCE_DIR:STATIC=/home/administrator/path_follower/gvsc_ws/src/pointgrey_camera_driver/wfov_camera_msgs
-
-//The directory containing a CMake configuration file for xacro.
-xacro_DIR:PATH=/opt/ros/melodic/share/xacro/cmake
 
 //The directory containing a CMake configuration file for xmlrpcpp.
 xmlrpcpp_DIR:PATH=/opt/ros/melodic/share/xmlrpcpp/cmake
@@ -851,7 +734,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_NM
 CMAKE_NM-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=18
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=12
 //ADVANCED property for variable: CMAKE_OBJCOPY
 CMAKE_OBJCOPY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_OBJDUMP

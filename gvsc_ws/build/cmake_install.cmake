@@ -139,12 +139,6 @@ if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   include("/home/administrator/path_follower/gvsc_ws/build/jackal/jackal_description/cmake_install.cmake")
   include("/home/administrator/path_follower/gvsc_ws/build/jackal/jackal_navigation/cmake_install.cmake")
   include("/home/administrator/path_follower/gvsc_ws/build/jackal_desktop/jackal_viz/cmake_install.cmake")
-  include("/home/administrator/path_follower/gvsc_ws/build/multi_jackal/multi_jackal_base/cmake_install.cmake")
-  include("/home/administrator/path_follower/gvsc_ws/build/follow_waypoints/cmake_install.cmake")
-  include("/home/administrator/path_follower/gvsc_ws/build/multi_jackal/multi_jackal_nav/cmake_install.cmake")
-  include("/home/administrator/path_follower/gvsc_ws/build/multi_jackal/multi_jackal_control/cmake_install.cmake")
-  include("/home/administrator/path_follower/gvsc_ws/build/multi_jackal/multi_jackal_description/cmake_install.cmake")
-  include("/home/administrator/path_follower/gvsc_ws/build/multi_jackal/multi_jackal_tutorials/cmake_install.cmake")
 
 endif()
 

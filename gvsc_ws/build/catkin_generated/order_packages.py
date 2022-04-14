@@ -2,4 +2,4 @@
 source_root_dir = '/home/administrator/path_follower/gvsc_ws/src'
 whitelisted_packages = ''.split(';') if '' != '' else []
 blacklisted_packages = ''.split(';') if '' != '' else []
-underlay_workspaces = '/home/administrator/path_follower/gvsc_ws/devel;/opt/ros/melodic'.split(';') if '/home/administrator/path_follower/gvsc_ws/devel;/opt/ros/melodic' != '' else []
+underlay_workspaces = '/opt/ros/melodic'.split(';') if '/opt/ros/melodic' != '' else []
