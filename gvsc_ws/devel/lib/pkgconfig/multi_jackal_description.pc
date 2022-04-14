@@ -1,0 +1,8 @@
+prefix=/home/administrator/path_follower/gvsc_ws/devel
+
+Name: multi_jackal_description
+Description: Description of multi_jackal_description
+Version: 0.0.5
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
