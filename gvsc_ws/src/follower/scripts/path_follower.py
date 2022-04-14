@@ -5,10 +5,11 @@ from std_msgs.msg import String
 import geometry_msgs.msg
 from geometry_msgs.msg import Pose, PoseStamped
 from geometry_msgs.msg import PoseWithCovarianceStamped, TransformStamped
-
+from move_base_msgs.msg import MoveBaseActionGoal
 global goal_pose
 goal_pose = PoseStamped()
-
+global move_goal 
+move_goal = MoveBaseActionGoal()
 def callback(msg):
     global goal_pose
     global path_pub
@@ -30,8 +31,8 @@ def callback(msg):
         #goal_pose.pose.orientation.y = msg.pose.pose.orientation.y 
         #goal_pose.pose.orientation.z = msg.pose.pose.orientation.z 
         #goal_pose.pose.orientation.w = msg.pose.pose.orientation.w 
-
-        path_pub.publish(msg)
+	move_goal.goal.target_pose=msg
+        path_pub.publish(move_goal)
 
         rospy.sleep(2)
 
@@ -49,7 +50,7 @@ def talker():
 
     # Publishes path to /move_base_simple/goal topic
     global path_pub
-    path_pub = rospy.Publisher('/move_base_simple/goal', PoseStamped, queue_size=10)
+    path_pub = rospy.Publisher('/move_base/goal', MoveBaseActionGoal, queue_size=10)
 
    
 
